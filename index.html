@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anusha Kanna | Project Management, Finance &amp; Analytics</title>
+<meta name="description" content="Project management professional with 2 years of experience, now pursuing a PGDM in Finance and Research &amp; Business Analytics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f7f9;
+  --surface:#ffffff;
+  --ink:#16213a;
+  --muted:#586174;
+  --rule:#dce1e8;
+  --accent:#0b6e7a;
+  --accent-soft:#e3f1f3;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:10}
+.skip:focus{left:0}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,p{margin:0}
+
+/* Hero */
+.hero{background:var(--ink);color:#fff;padding:clamp(2.5rem,7vw,5rem) 1.25rem clamp(2rem,5vw,3.5rem)}
+.wrap{max-width:70rem;margin:0 auto}
+.hero h1{font:600 clamp(2.8rem,9vw,5.5rem)/1 var(--serif);letter-spacing:-.02em}
+.hero .summary{max-width:46rem;margin-top:1.5rem;font-size:clamp(1.05rem,2.2vw,1.25rem);line-height:1.6;color:#d6dcea}
+.contact{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:2rem;font-size:.95rem}
+.contact li{display:flex;align-items:center;gap:.5rem;color:#c3cbdd}
+.contact a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}
+.contact a:hover{color:#8fd6de}
+.contact svg{width:1.05rem;height:1.05rem;flex:none;stroke:#8fd6de;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Layout */
+main.wrap{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);padding:clamp(2rem,5vw,3.5rem) 1.25rem 3rem}
+aside{align-self:start;position:sticky;top:1.5rem}
+section+section{margin-top:3rem}
+aside section+section{margin-top:2.25rem}
+h2{font:600 1.65rem/1.2 var(--serif);padding-bottom:.6rem;margin-bottom:1.5rem;border-bottom:2px solid var(--ink)}
+aside h2{font-size:1.3rem;margin-bottom:1rem}
+h3{font:600 1.1rem/1.35 var(--sans)}
+
+/* Skills */
+.skill-group+.skill-group{margin-top:1.25rem}
+.skill-group h3{font-size:.95rem;margin-bottom:.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips li{background:var(--accent-soft);color:#09505a;border-radius:.35rem;padding:.2rem .6rem;font-size:.85rem;line-height:1.5;font-weight:500}
+
+/* Education */
+.edu li{padding:.85rem 0;border-bottom:1px solid var(--rule)}
+.edu li:first-child{padding-top:0}
+.edu li:last-child{border-bottom:0}
+.edu .what{font-weight:600;font-size:.95rem;line-height:1.4}
+.edu .where{color:var(--muted);font-size:.9rem;margin-top:.15rem}
+.edu .meta{font-size:.85rem;margin-top:.25rem;color:var(--ink)}
+
+/* Experience timeline */
+.timeline{position:relative;padding-left:1.75rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.6rem;bottom:.6rem;width:2px;background:var(--rule)}
+.job{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:.6rem;padding:1.4rem 1.5rem}
+.job+.job{margin-top:1.25rem}
+.job::before{content:"";position:absolute;left:-1.75rem;top:1.75rem;width:.8rem;height:.8rem;margin-left:0;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--paper)}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;margin-bottom:.9rem}
+.org{font:600 1.3rem/1.25 var(--serif)}
+.role{color:var(--muted);font-size:.95rem}
+.dates{font-size:.9rem;font-weight:500;color:var(--accent);white-space:nowrap}
+.place{font-size:.9rem;color:var(--muted)}
+.bullets li{position:relative;padding-left:1.1rem;max-width:62ch}
+.bullets li+li{margin-top:.6rem}
+.bullets li::before{content:"";position:absolute;left:0;top:.72em;width:.4rem;height:.4rem;border-radius:50%;background:var(--accent)}
+
+/* Projects */
+.project{padding:1.3rem 0;border-top:1px solid var(--rule)}
+.project:first-of-type{border-top:0;padding-top:0}
+.project h3{display:flex;flex-wrap:wrap;gap:.2rem 1rem;align-items:baseline;justify-content:space-between;margin-bottom:.7rem}
+.project .tag{font:500 .9rem var(--sans);color:var(--accent);white-space:nowrap}
+
+/* Certifications */
+.certs li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+.certs li:first-child{padding-top:0}
+.certs li:last-child{border-bottom:0}
+.certs .when{color:var(--accent);font-weight:500;white-space:nowrap}
+
+footer{border-top:1px solid var(--rule);padding:1.5rem 1.25rem 2.5rem;text-align:center;color:var(--muted);font-size:.85rem}
+
+@media (max-width:60rem){
+  main.wrap{grid-template-columns:1fr}
+  aside{position:static}
+}
+@media (max-width:34rem){
+  .job{padding:1.1rem 1rem}
+  .timeline{padding-left:1.4rem}
+  .job::before{left:-1.4rem}
+  .certs li{flex-direction:column;gap:.1rem}
+}
+@media print{
+  .hero{background:none;color:#000;padding:0 0 1rem}
+  .hero .summary,.contact li,.contact a{color:#000}
+  aside{position:static}
+  main.wrap{grid-template-columns:1fr}
+  .job{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Anusha Kanna</h1>
+    <p class="summary">Project management professional with 2 years of experience, now pursuing a PGDM in Finance and Research &amp; Business Analytics. Managed 3 projects from start to finish, working with design, engineering, production and supply chain teams. Helped with an ERP implementation by checking cost and BOM data. Built skills in financial modelling, Excel, Power BI and SQL. Open to finance, analytics and project management roles.</p>
+    <ul class="contact" aria-label="Contact details">
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <span>Wagholi, Pune, Maharashtra, India</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <a href="tel:+917756943908" aria-label="Call +91 7756943908">+91 7756943908</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <a href="mailto:anushakanna19@gmail.com">anushakanna19@gmail.com</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+        <a href="https://linkedin.com/in/anusha-kanna-877294213" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile of Anusha Kanna (opens in a new tab)">linkedin.com/in/anusha-kanna-877294213</a>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <aside aria-label="Education and skills">
+    <section id="education" aria-labelledby="edu-h">
+      <h2 id="edu-h">Education</h2>
+      <ul class="edu">
+        <li>
+          <p class="what">PGDM, Finance &amp; Research and Business Analytics</p>
+          <p class="where">Lexicon MILE, Pune</p>
+          <p class="meta">2025–2027 | 77%</p>
+        </li>
+        <li>
+          <p class="what">B.Tech, Production Engineering</p>
+          <p class="where">Vishwakarma Institute of Technology, Pune</p>
+          <p class="meta">2019–2023 | 8.39 CGPA</p>
+        </li>
+        <li>
+          <p class="what">12th (Science)</p>
+          <p class="where">SES Junior College of Arts &amp; Science, Solapur</p>
+          <p class="meta">2017–2019 | 72%</p>
+        </li>
+        <li>
+          <p class="what">10th</p>
+          <p class="where">Janana Prabhodhini School</p>
+          <p class="meta">2017 | 83%</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Key Skills</h2>
+      <div class="skill-group">
+        <h3>Technical Skills</h3>
+        <ul class="chips">
+          <li>Python</li><li>Advanced Excel</li><li>Power BI</li><li>SQL</li><li>Financial Modelling &amp; DCF Valuation</li><li>ERP Systems (Opscale)</li><li>BOM &amp; Cost Data Analysis</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Functional Skills</h3>
+        <ul class="chips">
+          <li>Project Management</li><li>Financial Analysis &amp; Equity Valuation</li><li>Data Analysis &amp; Visualization</li><li>Risk Analysis &amp; Mitigation</li><li>Production Planning</li><li>Requirement Gathering</li><li>KPI Tracking &amp; Reporting</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Interpersonal Skills</h3>
+        <ul class="chips">
+          <li>Cross-functional Collaboration</li><li>Stakeholder Communication</li><li>Leadership</li><li>Problem Solving</li><li>Time Management</li><li>Presentation Skills</li>
+        </ul>
+      </div>
+    </section>
+  </aside>
+
+  <div>
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Work Experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3 class="org">Dexgreen India Pvt. Ltd.</h3>
+              <p class="role">Project Management – Engineer</p>
+              <p class="place">Pune, Maharashtra, India</p>
+            </div>
+            <p class="dates">Jul 2024 – Jun 2025</p>
+          </div>
+          <ul class="bullets">
+            <li>Managed end-to-end delivery of 3 cross-functional projects, from planning through execution and closure, ensuring alignment with business objectives.</li>
+            <li>Led project timelines, resource allocation, and risk mitigation strategies, tracking performance through KPIs and dashboards and presenting weekly status reports to leadership.</li>
+            <li>Supported the ERP implementation at Dexgreen by documenting existing departmental workflows and validating operational data, including Bill of Materials (BOM) and cost data, ahead of system migration.</li>
+            <li>Conducted risk analysis and mitigation planning, identifying process gaps and recommending improvements that helped deliver projects on time and within budget.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3 class="org">Transfix India Pvt. Ltd.</h3>
+              <p class="role">Project Management – GET</p>
+              <p class="place">Pune, Maharashtra, India</p>
+            </div>
+            <p class="dates">Jun 2023 – Jun 2024</p>
+          </div>
+          <ul class="bullets">
+            <li>Led project planning and requirement-gathering sessions with cross-functional stakeholders using the PACE methodology for end-to-end manufacturing operations.</li>
+            <li>Supported New Product Development (NPD) by conducting design reviews, coordinating tooling, and ensuring engineering compliance, preparing structured documentation for stakeholder sign-off.</li>
+            <li>Managed Core Business Tools (CBT) processes, including BOM preparation, and standardized reporting templates across 5 teams to improve consistency and traceability.</li>
+            <li>Oversaw monthly production planning using Opscale ERP, tracking inventory and process data to meet delivery timelines and optimize resource utilization.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="internship" aria-labelledby="int-h">
+      <h2 id="int-h">Internship Experience</h2>
+      <article class="job" style="margin-left:0">
+        <div class="job-head">
+          <div>
+            <h3 class="org">Tata Motors CVBU Plant</h3>
+            <p class="role">Intern</p>
+            <p class="place">Pune, Maharashtra, India</p>
+          </div>
+          <p class="dates">Jan 2023 – Jul 2023</p>
+        </div>
+        <ul class="bullets">
+          <li>Conducted productivity improvement in LCV and BIW lines using MOST (time study methodology).</li>
+          <li>Developed a productivity performance dashboard using Excel to support production planning decisions.</li>
+          <li>Performed Standardized Layout Process (SLP) analysis for LCV assembly, Trim, and BIW lines.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects" aria-labelledby="proj-h">
+      <h2 id="proj-h">Academic Projects</h2>
+      <article class="project">
+        <h3>Equity Valuation Model - Thermax Ltd. (NSE: THERMAX) <span class="tag">Oct 2026</span></h3>
+        <ul class="bullets">
+          <li>Built an Excel model with the income statement, balance sheet and cash flow statement for 10 years (FY17-FY26).</li>
+          <li>Analyzed growth, profit margins, ROE and ROCE, and compared Thermax with 7 listed companies.</li>
+          <li>Calculated free cash flow and WACC, and prepared a DCF with sensitivity tables and a football field chart.</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3>Time Value of Money - Capital Budgeting Analysis (Excel)</h3>
+        <ul class="bullets">
+          <li>Evaluated 5 investment proposals using NPV, IRR, payback period, profitability index and cumulative cash flows, with project-specific discount rates (7.4% to 11.4%).</li>
+          <li>Found all five NPV-positive and ranked the Direct-to-Consumer Site highest (IRR ~47%, PI 3.18); in a separate case with depreciation and 30% tax, payback was 6.1 years and NPV negative, so the project was rejected.</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3>SME Merchant Segmentation (Razorpay) <span class="tag">Python | Mar 2026</span></h3>
+        <ul class="bullets">
+          <li>Cleaned 18,000 merchant records, built new features, and used K-Means clustering to segment merchants into 3 groups: Struggling Starters, Reliable Performers and High-Risk Actives.</li>
+          <li>Recommended loan upsells, fraud controls and onboarding support for each group to improve sales and reduce churn.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="certifications" aria-labelledby="cert-h">
+      <h2 id="cert-h">Certifications</h2>
+      <ul class="certs">
+        <li><span>Financial Modelling &amp; Valuation</span><span class="when">Pursuing</span></li>
+        <li><span>Data for Business Analyst Using Microsoft Excel</span><span class="when">Jul 2026</span></li>
+        <li><span>Business Analysis Fundamentals</span><span class="when">Jul 2026</span></li>
+        <li><span>Financial Literacy, NISM</span><span class="when">Dec 2025</span></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p>Anusha Kanna &middot; Pune, Maharashtra, India</p>
+</footer>
+</body>
+</html>
